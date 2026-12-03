@@ -1,5 +1,5 @@
 # Gestión de Eventos Académicos
-
+camilo
 Aplicación web para publicar, consultar y gestionar eventos académicos: catálogo público con filtros, inscripciones con control de cupo, registro de asistencia, indicadores e historial de operaciones.
 
 ## Tecnologías

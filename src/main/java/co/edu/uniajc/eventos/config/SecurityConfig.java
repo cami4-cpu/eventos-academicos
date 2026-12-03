@@ -41,9 +41,9 @@ public class SecurityConfig {
             .csrf(csrf -> csrf.disable())
             .authorizeHttpRequests(a -> a
                 .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
-                .requestMatchers("/", "/index.html", "/login.html", "/registro.html",
+                .requestMatchers("/", "/index.html", "/login.html", "/registro.html", "/estadisticas.html",
                         "/css/**", "/js/**", "/favicon.ico",
-                        "/api/catalogo", "/api/categorias", "/api/auth/registro").permitAll()
+                        "/api/catalogo", "/api/categorias", "/api/estadisticas", "/api/auth/registro").permitAll()
                 .requestMatchers("/organizador.html", "/api/eventos/**")
                         .hasAnyRole("ORGANIZADOR", "ADMINISTRADOR")
                 .anyRequest().authenticated())
