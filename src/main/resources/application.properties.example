@@ -3,7 +3,7 @@ spring.application.name=eventos-academicos
 # --- Opción A (la usada en el proyecto): PostgreSQL ---
 spring.datasource.url=jdbc:postgresql://localhost:5432/eventos_academicos
 spring.datasource.username=postgres
-spring.datasource.password= 1515
+spring.datasource.password=TU_CLAVE
 
 # --- Opción B: H2 en memoria, sin instalar nada (no probada en la entrega) ---
 # spring.datasource.url=jdbc:h2:mem:eventos
